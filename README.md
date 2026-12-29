@@ -1,27 +1,42 @@
+<div align="center">
+
 # Привет! Я `enot6436-afk` 👋
 
-Автор проектов для Android, Linux и HyperOS. Собираю кастомные ядра под реальное железо, инструменты и интерфейсы — и проверяю всё на живых устройствах.
+Делаю проекты для **Android**, **Linux** и **HyperOS**: кастомные ядра под реальное железо, клавиатуру и браузер — с проверкой на живых устройствах и открытым кодом.
 
-## 🔥 Основной проект: ядро Kali NetHunter для Redmi Note 15 4G (`spinel`)
+</div>
 
-### ➡️ [github.com/enot6436-afk/spinel-nethunter-kernel](https://github.com/enot6436-afk/spinel-nethunter-kernel)
+## 🚀 Мои три главных проекта
 
-**Кастомное ядро Linux 6.12.69 (GKI) для Xiaomi Redmi Note 15 4G (`spinel`, код 2510DRA23E, MediaTek MT6789I / Helio G100 Ultra, платформа G99) с поддержкой Kali NetHunter Full и инъекцией внешнего USB Wi-Fi.**
+### 1. [spinel-nethunter-kernel](https://github.com/enot6436-afk/spinel-nethunter-kernel)
+**Кастомное ядро Linux 6.12.69 (GKI) для Xiaomi Redmi Note 15 4G (`spinel` / `2510DRA23E`, MediaTek MT6789I / Helio G100 Ultra, платформа G99) — Kali NetHunter Full и инъекция USB Wi-Fi.**
 
-Что внутри:
-- **Kali NetHunter Full** на стоковой базе HyperOS 4.0.8.0 (Android 17): HID / BadUSB, USB-гаджеты, chroot и приложение NetHunter.
-- **Инъекция USB Wi-Fi** (rt2870 / RT5370 `148f:5370`, rt2x00, ath9k_htc, mt76, rtl8xxxu) — проверена на реальном железе.
-- **Сохранение KMI и CRC** для совместимости с вендорскими модулями MediaTek (`vendor_dlkm`).
-- Готовый собранный `boot.img` (`prebuilt/nethunter-boot-v2.img`), полный `.config`, фрагменты конфигурации, скрипты сборки и проверки `KMI` / `Module.symvers`, а также готовый Magisk-модуль `rt2870_module.zip`.
+- База — стоковая **HyperOS 4.0.8.0 (Android 17)**, сохранена совместимость KMI / CRC вендорских модулей.
+- Инъекция внешнего USB Wi-Fi (`rt2870` / `RT5370`), проверена на железе (52/52).
+- Готовый `boot.img` и Magisk-модуль в релизе.
+- 📥 [Скачать последний релиз](https://github.com/enot6436-afk/spinel-nethunter-kernel/releases/latest)
 
-Ключевые слова для поиска: Redmi Note 15 4G `2510DRA23E` `spinel` NetHunter kernel, Kali NetHunter Helio G100 Ultra / MT6789 / G99 GKI kernel, HyperOS 4 NetHunter, USB Wi-Fi injection Android kernel 6.12.
+`nethunter` · `kali-nethunter` · `spinel` · `redmi-note-15` · `mt6789` · `helio-g100` · `hyperos` · `gki`
 
-## 🧩 Другие публичные репозитории
+### 2. [Gloom Browser — `gloom-browser`](https://github.com/enot6436-afk/gloom-browser)
+**Настраиваемый приватный браузер сразу для Linux и Android, с темами, блокировщиком рекламы и инкогнито.**
 
-- [empty-keyboard](https://github.com/enot6436-afk/empty-keyboard) — умная Android-клавиатура: RU/EN, офлайн-подсказки, свайп-ввод, темы.
-- [desktop-animation](https://github.com/enot6436-afk/desktop-animation) — живой компаньон для рабочего стола Hyprland (QML).
-- [Linux_bot](https://github.com/enot6436-afk/Linux_bot) — проект для Linux.
+- **Linux:** Python + PySide6 (QtWebEngine), каталог расширений Chrome Web Store (MV3), 11 тем, стартовая страница Gloom Start, панель изолированных веб-приложений, прокси, `DNT`/`Sec-GPC`.
+- **Android:** нативный Java + WebView интерфейс (Android 8.0+), нижняя навигация, карточки вкладок, ящик закреплённых приложений, настоящий инкогнито с очисткой профиля, блокировка рекламы, RU/EN.
+- 📱 [Скачать Gloom для Android APK / Linux wheel](https://github.com/enot6436-afk/gloom-browser/releases/latest)
+
+`browser` · `android-browser` · `pyside6` · `qtwebengine` · `privacy` · `adblock` · `incognito`
+
+### 3. [Empty Keyboard — `empty-keyboard`](https://github.com/enot6436-afk/empty-keyboard)
+**Умная офлайн-клавиатура для Android на Kotlin: RU/EN, свайп-ввод, нейросетевые подсказки и куча тем — без рекламы и телеметрии.**
+
+- Полностью офлайн: словари, n-граммы и нейросетевой переранжировщик TensorFlow Lite внутри APK (ничего не уходит в облако).
+- Свайп-ввод (glide typing), автокоррекция с учётом попадания пальца, восстановление «ё», подсказки вычислений.
+- Буфер обмена, перевод на устройстве, голосовой ввод, десятки тем и анимаций клавиш, инкогнито-режим.
+- 📥 [Скачать Empty Keyboard APK](https://github.com/enot6436-afk/empty-keyboard/releases/latest)
+
+`android` · `keyboard` · `ime` · `kotlin` · `swipe-typing` · `offline` · `tensorflow-lite`
 
 ---
 
-Полный список моих репозиториев: https://github.com/enot6436-afk?tab=repositories
+Профиль на GitHub: https://github.com/enot6436-afk · Все публичные репозитории: https://github.com/enot6436-afk?tab=repositories
